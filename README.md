@@ -121,7 +121,7 @@ README.md
 - Data exploration
 - Analytical thinking
 
----
+
 
 ## 👩‍💻 Author
 
